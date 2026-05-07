@@ -1,0 +1,111 @@
+.calendar-shell {
+  overflow: hidden;
+}
+
+.calendar-shell .rbc-calendar {
+  min-height: 560px;
+  font-family: inherit;
+  color: #16324f;
+}
+
+.calendar-shell .rbc-toolbar {
+  margin-bottom: 16px;
+  gap: 10px;
+}
+
+.calendar-shell .rbc-toolbar-label {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #16324f;
+}
+
+.calendar-shell .rbc-btn-group {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.calendar-shell .rbc-btn-group button {
+  border: 1px solid rgba(21, 101, 192, 0.18);
+  background: #fff;
+  color: #16324f;
+  border-radius: 10px !important;
+  box-shadow: none;
+  padding: 6px 12px;
+  font-weight: 700;
+}
+
+.calendar-shell .rbc-btn-group button:hover {
+  background: rgba(21, 101, 192, 0.08);
+}
+
+.calendar-shell .rbc-btn-group button.rbc-active {
+  background: #1565c0;
+  color: #fff;
+  border-color: #1565c0;
+}
+
+.calendar-shell .rbc-time-view,
+.calendar-shell .rbc-month-view,
+.calendar-shell .rbc-agenda-view {
+  border: 1px solid rgba(18, 40, 72, 0.08);
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.calendar-shell .rbc-header {
+  padding: 10px 6px;
+  background: rgba(21, 101, 192, 0.06);
+  color: #16324f;
+  font-weight: 700;
+  border-bottom: 1px solid rgba(18, 40, 72, 0.08);
+}
+
+.calendar-shell .rbc-time-header-content,
+.calendar-shell .rbc-time-content,
+.calendar-shell .rbc-day-bg + .rbc-day-bg,
+.calendar-shell .rbc-month-row + .rbc-month-row,
+.calendar-shell .rbc-header + .rbc-header {
+  border-color: rgba(18, 40, 72, 0.08);
+}
+
+.calendar-shell .rbc-today {
+  background: rgba(46, 125, 50, 0.08);
+}
+
+.calendar-shell .rbc-off-range-bg {
+  background: rgba(15, 35, 64, 0.025);
+}
+
+.calendar-shell .rbc-event {
+  border: 0;
+  border-radius: 8px;
+  padding: 3px 6px;
+  background: linear-gradient(135deg, #1565c0 0%, #2e7d32 100%);
+  box-shadow: 0 8px 18px rgba(21, 101, 192, 0.18);
+}
+
+.calendar-shell .rbc-event-label,
+.calendar-shell .rbc-event-content {
+  font-size: 12px;
+}
+
+.course-scroll-list {
+  max-height: 420px;
+  overflow: auto;
+}
+
+@media (max-width: 900px) {
+  .calendar-shell .rbc-calendar {
+    min-height: 420px;
+  }
+
+  .calendar-shell .rbc-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .calendar-shell .rbc-btn-group {
+    flex-wrap: wrap;
+  }
+}
